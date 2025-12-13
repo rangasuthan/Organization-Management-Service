@@ -132,7 +132,7 @@ FastAPI automatically generates interactive documentation:
 
 ## 🏗️ Architecture Overview
 
-![System Architecture](architecture.png)
+![System Architecture](https://github.com/user-attachments/assets/3117919e-58b7-4127-8e11-40616b6f4301)
 
 ### High-Level Design
 - **Client** communicates via REST APIs.
